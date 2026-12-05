@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liquidity pool: what it means in crypto | TokenAlphabet</title>
+<meta name="description" content="A liquidity pool is a smart contract holding two tokens that traders swap against on a DEX. How the x × y = k formula sets the price, a worked example and the risks.">
+<link rel="canonical" href="https://tokenalphabet-ui.github.io/glossary/liquidity-pool">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Liquidity pool: what it means in crypto | TokenAlphabet">
+<meta property="og:description" content="A liquidity pool is a smart contract holding two tokens that traders swap against on a DEX. How the x × y = k formula sets the price, a worked example and the risks.">
+<meta property="og:url" content="https://tokenalphabet-ui.github.io/glossary/liquidity-pool">
+<meta property="og:image" content="https://avatars.githubusercontent.com/tokenalphabet-ui?s=400">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@token_alphabet">
+<link rel="icon" href="https://avatars.githubusercontent.com/tokenalphabet-ui?s=64">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Liquidity pool", "description": "A liquidity pool is a smart contract holding two tokens that traders swap against on a DEX. How the x × y = k formula sets the price, a worked example and the risks.", "url": "https://tokenalphabet-ui.github.io/glossary/liquidity-pool", "inDefinedTermSet": "https://tokenalphabet-ui.github.io/glossary/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="https://avatars.githubusercontent.com/tokenalphabet-ui?s=72" alt="TokenAlphabet logo">
+<a class="brand" href="/">TokenAlphabet</a>
+<nav><a href="/glossary/">Glossary</a><a href="https://github.com/tokenalphabet-ui">GitHub</a><a href="https://token-alphabet.com/">Live prices</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="/">Home</a> / <a href="/glossary/">Glossary</a> / Liquidity pool</div>
+<h1>Liquidity pool</h1>
+<p>A liquidity pool is a smart contract that holds a pair of tokens, for example ETH and USDC, so people can trade between them without a buyer on the other side. The tokens come from liquidity providers, who deposit both assets and get a share of the trading fees in return. Most decentralized exchanges work this way.</p><p>Uniswap v2 sets the price with a simple rule: the product of the two balances stays constant, x × y = k. Take a pool with 10 ETH and 30,000 USDC, so k is 300,000 and ETH costs 3,000 USDC. A trader who puts in 3,000 USDC raises that side to 33,000, and the ETH side must drop to 300,000 / 33,000, about 9.09. The trader receives roughly 0.91 ETH, an average price near 3,300. That gap is price impact, and it shrinks as the pool gets deeper.</p><p>Each swap on a classic Uniswap v2 pool pays a 0.3% fee that stays in the pool. Providers hold LP tokens or, on Uniswap v3, an NFT position with a chosen price range. Curve uses a different formula built for assets that should trade near 1:1, such as two stablecoins.</p><p>Providing liquidity carries risk. When prices move, the pool sells the rising token and buys the falling one, so the provider can end up with less value than if they had held, known as impermanent loss. Pools for new tokens can also be emptied by the creator in a rug pull.</p>
+<div class="box">
+<h2>On TokenAlphabet</h2>
+<ul class="plain"><li><a href="https://tokenalphabet.com/cryptocurrencies/uniswap-uni-price">Uniswap (UNI) price</a></li><li><a href="https://token-alphabet.com/cryptocurrencies/ethereum-eth-price">Ethereum price and chart</a></li><li><a href="https://token-alphabet.com/sectors/decentralized-finance-defi">DeFi coins by market cap</a></li></ul>
+</div>
+<p>Related terms: <a href="/glossary/dex-vs-cex">DEX vs CEX</a>, <a href="/glossary/defi">DeFi (decentralized finance)</a>, <a href="/glossary/gas-fee">Gas fee</a>, <a href="/glossary/stablecoin">Stablecoin</a>, <a href="/glossary/wrapped-token">Wrapped token</a></p>
+
+</div></main>
+<footer><div class="wrap">
+<p><a href="https://token-alphabet.com/">token-alphabet.com</a> · <a href="https://token-alphabet.com/blog">Blog</a> · <a href="https://x.com/token_alphabet">X</a> · <a href="https://github.com/tokenalphabet-ui">GitHub</a></p>
+<p>Educational content, not financial advice. Crypto prices are volatile and you can lose money.</p>
+</div></footer>
+</body>
+</html>
