@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slippage: what it means in crypto | TokenAlphabet</title>
+<meta name="description" content="Slippage is the gap between the price you expect for a trade and the price you actually get. Why it happens on DEXs and exchanges, a worked example and how slippage tolerance protects you.">
+<link rel="canonical" href="https://tokenalphabet-ui.github.io/glossary/slippage">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Slippage: what it means in crypto | TokenAlphabet">
+<meta property="og:description" content="Slippage is the gap between the price you expect for a trade and the price you actually get. Why it happens on DEXs and exchanges, a worked example and how slippage tolerance protects you.">
+<meta property="og:url" content="https://tokenalphabet-ui.github.io/glossary/slippage">
+<meta property="og:image" content="https://avatars.githubusercontent.com/tokenalphabet-ui?s=400">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@token_alphabet">
+<link rel="icon" href="https://avatars.githubusercontent.com/tokenalphabet-ui?s=64">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Slippage", "description": "Slippage is the gap between the price you expect for a trade and the price you actually get. Why it happens on DEXs and exchanges, a worked example and how slippage tolerance protects you.", "url": "https://tokenalphabet-ui.github.io/glossary/slippage", "inDefinedTermSet": "https://tokenalphabet-ui.github.io/glossary/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="https://avatars.githubusercontent.com/tokenalphabet-ui?s=72" alt="TokenAlphabet logo">
+<a class="brand" href="/">TokenAlphabet</a>
+<nav><a href="/glossary/">Glossary</a><a href="https://github.com/tokenalphabet-ui">GitHub</a><a href="https://token-alphabet.com/">Live prices</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="/">Home</a> / <a href="/glossary/">Glossary</a> / Slippage</div>
+<h1>Slippage</h1>
+<p>Slippage is the difference between the price shown when you submit a trade and the price at which it actually fills. It can go against you or, less often, in your favor. Two things cause it: other trades that change the price before yours lands, and your own order being too large for the liquidity available.</p><p>On a centralized exchange, a market order fills against the order book level by level. If you buy 5 BTC and only 2 BTC are offered at the best price, the remaining 3 BTC fill at higher prices, and your average cost rises. A limit order avoids this but may not fill at all.</p><p>On a decentralized exchange you set a slippage tolerance before you swap. Say the app quotes 0.909 ETH for 3,000 USDC and your tolerance is 1%. The transaction then carries a minimum of about 0.900 ETH. If the pool price moves further than that before your swap is included in a block, the swap reverts. On Ethereum you still pay the gas for the failed transaction.</p><p>A very high tolerance invites trouble. Bots watch the public mempool and can run a sandwich attack: they buy just before your swap and sell right after it, taking the difference you agreed to give up. Keep tolerance low for liquid pairs, raise it only for thin pools or tokens with a transfer tax, and check the minimum received line before you sign.</p>
+<div class="box">
+<h2>On TokenAlphabet</h2>
+<ul class="plain"><li><a href="https://token-alphabet.com/cryptocurrencies/ethereum-eth-price">Ethereum price and chart</a></li><li><a href="https://tokenalphabet.com/cryptocurrencies/uniswap-uni-price">Uniswap (UNI) price</a></li><li><a href="https://token-alphabet.com/sectors/decentralized-finance-defi">DeFi coins by market cap</a></li><li><a href="https://token-alphabet.com/crypto-market-overview">Crypto market overview</a></li></ul>
+</div>
+<p>Related terms: <a href="/glossary/liquidity-pool">Liquidity pool</a>, <a href="/glossary/dex-vs-cex">DEX vs CEX</a>, <a href="/glossary/gas-fee">Gas fee</a>, <a href="/glossary/defi">DeFi (decentralized finance)</a></p>
+
+</div></main>
+<footer><div class="wrap">
+<p><a href="https://token-alphabet.com/">token-alphabet.com</a> · <a href="https://token-alphabet.com/blog">Blog</a> · <a href="https://x.com/token_alphabet">X</a> · <a href="https://github.com/tokenalphabet-ui">GitHub</a></p>
+<p>Educational content, not financial advice. Crypto prices are volatile and you can lose money.</p>
+</div></footer>
+</body>
+</html>
