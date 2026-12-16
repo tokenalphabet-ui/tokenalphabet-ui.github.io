@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart contract: what it means in crypto | TokenAlphabet</title>
+<meta name="description" content="A smart contract is a program stored on a blockchain that runs exactly as written when a transaction calls it. How it works on Ethereum, the DAO hack of 2016, token approvals and how to check a contract before you sign.">
+<link rel="canonical" href="https://tokenalphabet-ui.github.io/glossary/smart-contract">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smart contract: what it means in crypto | TokenAlphabet">
+<meta property="og:description" content="A smart contract is a program stored on a blockchain that runs exactly as written when a transaction calls it. How it works on Ethereum, the DAO hack of 2016, token approvals and how to check a contract before you sign.">
+<meta property="og:url" content="https://tokenalphabet-ui.github.io/glossary/smart-contract">
+<meta property="og:image" content="https://avatars.githubusercontent.com/tokenalphabet-ui?s=400">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@token_alphabet">
+<link rel="icon" href="https://avatars.githubusercontent.com/tokenalphabet-ui?s=64">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Smart contract", "description": "A smart contract is a program stored on a blockchain that runs exactly as written when a transaction calls it. How it works on Ethereum, the DAO hack of 2016, token approvals and how to check a contract before you sign.", "url": "https://tokenalphabet-ui.github.io/glossary/smart-contract", "inDefinedTermSet": "https://tokenalphabet-ui.github.io/glossary/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="https://avatars.githubusercontent.com/tokenalphabet-ui?s=72" alt="TokenAlphabet logo">
+<a class="brand" href="/">TokenAlphabet</a>
+<nav><a href="/glossary/">Glossary</a><a href="https://github.com/tokenalphabet-ui">GitHub</a><a href="https://token-alphabet.com/">Live prices</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="/">Home</a> / <a href="/glossary/">Glossary</a> / Smart contract</div>
+<h1>Smart contract</h1>
+<p>A smart contract is a program deployed to a blockchain at its own address. Anyone can call it with a transaction, and every node runs the same code and gets the same result. Nick Szabo described the idea in 1994 using a vending machine as the example: put in the right coin, get the item, no clerk involved. Ethereum made it practical in July 2015 with a virtual machine that runs contract code, mostly written in Solidity.</p><p>Almost everything in DeFi is a contract. An ERC-20 token is a contract that keeps a table of balances. A Uniswap pool is a contract that holds two tokens and prices swaps with a formula. Each call costs gas, paid to the network, not to the author of the code.</p><p>Code that cannot be changed also means bugs that cannot be patched quickly. In June 2016 an attacker used a reentrancy flaw in The DAO to drain about 3.6 million ETH. Ethereum answered with a hard fork that returned the funds, and the chain that refused the fork continues as Ethereum Classic. Many projects now use upgradeable proxy contracts, which fixes that problem but means an admin key can change the rules.</p><p>For a wallet user the risky moment is the approval. Signing approve lets a contract move your tokens, often with no limit. Before signing, check on Etherscan that the address matches the one in the project&#x27;s docs and that the source code is verified, and remove approvals you no longer need with a tool like Revoke.cash.</p>
+<div class="box">
+<h2>On TokenAlphabet</h2>
+<ul class="plain"><li><a href="https://tokenalphabet.com/blog/etherscan-explained-how-to-read-blockchain-transactions-like-a-pro">Etherscan explained: how to read transactions</a></li><li><a href="https://token-alphabet.com/cryptocurrencies/ethereum-eth-price">Ethereum price and chart</a></li><li><a href="https://token-alphabet.com/sectors/decentralized-finance-defi">DeFi coins by market cap</a></li><li><a href="https://tokenalphabet.com/cryptocurrencies/uniswap-uni-price">Uniswap (UNI) price</a></li></ul>
+</div>
+<p>Related terms: <a href="/glossary/defi">DeFi (decentralized finance)</a>, <a href="/glossary/gas-fee">Gas fee</a>, <a href="/glossary/liquidity-pool">Liquidity pool</a>, <a href="/glossary/wrapped-token">Wrapped token</a>, <a href="/glossary/self-custody">Self-custody</a>, <a href="/glossary/airdrop">Airdrop</a></p>
+
+</div></main>
+<footer><div class="wrap">
+<p><a href="https://token-alphabet.com/">token-alphabet.com</a> · <a href="https://token-alphabet.com/blog">Blog</a> · <a href="https://x.com/token_alphabet">X</a> · <a href="https://github.com/tokenalphabet-ui">GitHub</a></p>
+<p>Educational content, not financial advice. Crypto prices are volatile and you can lose money.</p>
+</div></footer>
+</body>
+</html>
