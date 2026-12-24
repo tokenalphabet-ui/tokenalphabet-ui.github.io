@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandwich attack: what it means in crypto | TokenAlphabet</title>
+<meta name="description" content="A sandwich attack is when a bot trades right before and right after your DEX swap so you get a worse price. How it works, the $220,764 swap that returned $5,271, and a 10-second check before you confirm.">
+<link rel="canonical" href="https://tokenalphabet-ui.github.io/glossary/sandwich-attack">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sandwich attack: what it means in crypto | TokenAlphabet">
+<meta property="og:description" content="A sandwich attack is when a bot trades right before and right after your DEX swap so you get a worse price. How it works, the $220,764 swap that returned $5,271, and a 10-second check before you confirm.">
+<meta property="og:url" content="https://tokenalphabet-ui.github.io/glossary/sandwich-attack">
+<meta property="og:image" content="https://avatars.githubusercontent.com/tokenalphabet-ui?s=400">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@token_alphabet">
+<link rel="icon" href="https://avatars.githubusercontent.com/tokenalphabet-ui?s=64">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Sandwich attack", "description": "A sandwich attack is when a bot trades right before and right after your DEX swap so you get a worse price. How it works, the $220,764 swap that returned $5,271, and a 10-second check before you confirm.", "url": "https://tokenalphabet-ui.github.io/glossary/sandwich-attack", "inDefinedTermSet": "https://tokenalphabet-ui.github.io/glossary/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="https://avatars.githubusercontent.com/tokenalphabet-ui?s=72" alt="TokenAlphabet logo">
+<a class="brand" href="/">TokenAlphabet</a>
+<nav><a href="/glossary/">Glossary</a><a href="https://github.com/tokenalphabet-ui">GitHub</a><a href="https://token-alphabet.com/">Live prices</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="/">Home</a> / <a href="/glossary/">Glossary</a> / Sandwich attack</div>
+<h1>Sandwich attack</h1>
+<p>A sandwich attack happens on a decentralized exchange when a bot places one trade just before your swap and another right after it. The first trade pushes the price up, your swap fills at the worse price, and the second trade sells what the bot bought. On Ethereum the bot usually finds you in the mempool, the public queue of pending transactions.</p><p>Your slippage tolerance sets how much the bot can take. Say the quote is 1,000 tokens. At 3% slippage you accept as few as 970, so the bot can take up to 30 tokens. At 0.5% the floor is 995. Past your limit the swap fails, although you may still pay gas.</p><p>On March 12, 2025 a trader sent $220,764 in USDC through a Uniswap v3 pool and got about $5,271 in USDT back. The bot had briefly pulled liquidity out of the pool. Uniswap&#x27;s CEO said the trade did not come through its official interface, and some observers suspected money laundering.</p><p>A 10-second check before you confirm: read the minimum received line, not the quote. If it looks too low, reduce the slippage. Then see if your wallet sends swaps through a private route such as Flashbots Protect, which keeps them out of the public mempool. That lowers the risk but does not remove it.</p>
+<div class="box">
+<h2>On TokenAlphabet</h2>
+<ul class="plain"><li><a href="https://tokenalphabet.com/blog/sandwich-attack-myths-what-really-happens-to-your-swap">Sandwich attack myths: what really happens to your swap</a></li><li><a href="https://tokenalphabet.com/blog/maximal-extractable-value-who-profits-from-your-ethereum-trade">Maximal extractable value: who profits from your trade</a></li><li><a href="https://token-alphabet.com/sectors/decentralized-finance-defi">DeFi coins by market cap</a></li><li><a href="https://token-alphabet.com/cryptocurrencies/ethereum-eth-price">Ethereum price and chart</a></li></ul>
+</div>
+<p>Related terms: <a href="/glossary/slippage">Slippage</a>, <a href="/glossary/liquidity-pool">Liquidity pool</a>, <a href="/glossary/dex-vs-cex">DEX vs CEX</a>, <a href="/glossary/gas-fee">Gas fee</a>, <a href="/glossary/limit-vs-market-order">Limit vs market order</a>, <a href="/glossary/smart-contract">Smart contract</a></p>
+
+</div></main>
+<footer><div class="wrap">
+<p><a href="https://token-alphabet.com/">token-alphabet.com</a> · <a href="https://token-alphabet.com/blog">Blog</a> · <a href="https://x.com/token_alphabet">X</a> · <a href="https://github.com/tokenalphabet-ui">GitHub</a></p>
+<p>Educational content, not financial advice. Crypto prices are volatile and you can lose money.</p>
+</div></footer>
+</body>
+</html>
