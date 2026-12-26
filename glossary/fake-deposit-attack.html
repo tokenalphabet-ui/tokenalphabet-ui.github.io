@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fake deposit attack: what it means in crypto | TokenAlphabet</title>
+<meta name="description" content="A fake deposit attack tricks an exchange or seller into crediting coins that never arrived. How it works, the XRP partial payment example, what is known about the Coinbase deposit bug, and a 10-second check.">
+<link rel="canonical" href="https://tokenalphabet-ui.github.io/glossary/fake-deposit-attack">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fake deposit attack: what it means in crypto | TokenAlphabet">
+<meta property="og:description" content="A fake deposit attack tricks an exchange or seller into crediting coins that never arrived. How it works, the XRP partial payment example, what is known about the Coinbase deposit bug, and a 10-second check.">
+<meta property="og:url" content="https://tokenalphabet-ui.github.io/glossary/fake-deposit-attack">
+<meta property="og:image" content="https://avatars.githubusercontent.com/tokenalphabet-ui?s=400">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@token_alphabet">
+<link rel="icon" href="https://avatars.githubusercontent.com/tokenalphabet-ui?s=64">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Fake deposit attack", "description": "A fake deposit attack tricks an exchange or seller into crediting coins that never arrived. How it works, the XRP partial payment example, what is known about the Coinbase deposit bug, and a 10-second check.", "url": "https://tokenalphabet-ui.github.io/glossary/fake-deposit-attack", "inDefinedTermSet": "https://tokenalphabet-ui.github.io/glossary/"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<img src="https://avatars.githubusercontent.com/tokenalphabet-ui?s=72" alt="TokenAlphabet logo">
+<a class="brand" href="/">TokenAlphabet</a>
+<nav><a href="/glossary/">Glossary</a><a href="https://github.com/tokenalphabet-ui">GitHub</a><a href="https://token-alphabet.com/">Live prices</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="/">Home</a> / <a href="/glossary/">Glossary</a> / Fake deposit attack</div>
+<h1>Fake deposit attack</h1>
+<p>A fake deposit attack, also called a false top-up, makes a payment look complete when little or nothing arrived. The target is the software that reads the blockchain and credits an account. If it credits the wrong amount, the attacker withdraws real coins before anyone compares the books.</p><p>The XRP Ledger documentation describes one version. A sender can mark a transfer as a partial payment, so the Amount field may say 10,000 XRP while 1 XRP is delivered. The transaction still counts as successful. Software has to read the delivered_amount field instead. In April 2026 Bybit said it had blocked another version, where a large transfer inside a batch was built to fail while small ones went through. It put the potential loss at more than 1 billion DOT and said nothing was wrongly credited.</p><p>On December 25, 2026 Coinbase said a bug in its deposit processing let someone take a small amount of company cash, and that customer funds were not affected. On-chain trackers estimated $80 million to $86 million, a figure Coinbase had not confirmed. It has not explained how the bug worked, so nobody outside can say yet whether this was a fake deposit.</p><p>The same trick is used on people who sell coins or goods directly. A 10-second check before you hand anything over: ignore the screenshot, open the transaction in a block explorer, and look at the status, the amount received and the token&#x27;s contract address. Then confirm that your own wallet balance went up.</p>
+<div class="box">
+<h2>On TokenAlphabet</h2>
+<ul class="plain"><li><a href="https://tokenalphabet.com/blog/etherscan-explained-how-to-read-blockchain-transactions-like-a-pro">Etherscan explained: how to read transactions</a></li><li><a href="https://tokenalphabet.com/blog/biggest-crypto-hacks-that-changed-the-industry-forever">Biggest crypto hacks that changed the industry</a></li><li><a href="https://token-alphabet.com/cryptocurrencies/xrp-price">XRP price and chart</a></li></ul>
+</div>
+<p>Related terms: <a href="/glossary/exchange-hack">Exchange hack</a>, <a href="/glossary/hot-wallet">Hot wallet</a>, <a href="/glossary/stablecoin">Stablecoin</a>, <a href="/glossary/smart-contract">Smart contract</a>, <a href="/glossary/self-custody">Self-custody</a>, <a href="/glossary/dex-vs-cex">DEX vs CEX</a></p>
+
+</div></main>
+<footer><div class="wrap">
+<p><a href="https://token-alphabet.com/">token-alphabet.com</a> · <a href="https://token-alphabet.com/blog">Blog</a> · <a href="https://x.com/token_alphabet">X</a> · <a href="https://github.com/tokenalphabet-ui">GitHub</a></p>
+<p>Educational content, not financial advice. Crypto prices are volatile and you can lose money.</p>
+</div></footer>
+</body>
+</html>
